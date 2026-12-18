@@ -2,6 +2,10 @@
 
 Öffentliches Bildarchiv für Airtable, Claude und andere 28LOTS-Anwendungen.
 
+## [Katalogarchiv Juli 2026](katalog-2026-07/README.md)
+
+[55 A4-Seiten](katalog-2026-07/A4) · [Ostern mit 27 Artikeln](katalog-2026-07/Ostern) · [Unternehmensgeschichten und Fairtrade](katalog-2026-07/Story) · [Fotos der Manufaktur und Produktmotive](katalog-2026-07/Fotos) · [Wallpaper](katalog-2026-07/Wallpaper) · [Direktlinks als CSV](katalog-2026-07/manifest.csv)
+
 ## Produktbilder
 - `png/`: transparente, hochauflösende PNG-Dateien
 - `jpg/`: hochauflösende JPG-Dateien mit weißem Hintergrund
