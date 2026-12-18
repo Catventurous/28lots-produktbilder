@@ -1,5 +1,12 @@
 # 28LOTS · Bewerbungsvorlagen für Saisonmärkte
 
+**Aktuelle Firmenanschrift für neue Bewerbungen**  
+28lots GmbH  
+Schnirchgasse 11/Top 001  
+1030 Wien, Österreich
+
+Die Anschrift wurde am 18.12.2026 vom Unternehmen bestätigt. Historische Beispiele können abweichende Angaben enthalten. Für die Marke verwenden wir 28LOTS.
+
 Stand 18. Dezember 2026. Die Beispiele zeigen frühere Konzepte. Für neue Märkte zuerst die Ausschreibung prüfen und eine eigene Fassung erstellen. Persönliche Kontaktblöcke und Katalogseiten mit direkten Kontaktdaten wurden in den neuen PDF-Beispielen ausgelassen. Die Seitenzählung der Originale kann deshalb abweichen.
 
 ## Ostern
