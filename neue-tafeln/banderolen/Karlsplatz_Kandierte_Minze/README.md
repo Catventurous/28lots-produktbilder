@@ -1,0 +1,3 @@
+# Wiener Karlsplatz – mit kandierter Minze
+
+Entwurf v01, 19.12.2026. Schnittformat 192 × 75 mm, 3 mm Beschnitt, Schnittmarken, Original-28LOTS-Logos. Aquarell-Sujet 1635 × 962 Pixel, im PDF CMYK (FOGRA39), effektive Auflösung ca. 385–391 ppi. Rückseite aus Originalvorlage Kandierter Blütengarten als ausdrücklich markierter Platzhalter. Rezeptur einschließlich Zutaten, Allergene, Nährwerte, EAN und Produktclaims vor Druckfreigabe anhand tatsächlicher Minzschokolade ersetzen beziehungsweise prüfen. Falzpositionen anhand physischer Verpackung prüfen; keine PDF/X-Validierung. Nicht zur Produktion freigegeben.
