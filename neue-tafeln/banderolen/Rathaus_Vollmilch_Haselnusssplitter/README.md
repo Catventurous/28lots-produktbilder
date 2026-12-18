@@ -1,0 +1,3 @@
+# Wiener Rathaus – Vollmilch · Haselnusssplitter
+
+Banderole 192 × 75 mm + 3 mm Beschnitt. Tafel 75 × 150 mm, angenommene Dicke 9 mm. Design in reduzierter Augsburger Bildsprache; Sujet 1448 × 1086 Pixel (ca. 490 ppi im Layout), CMYK FOGRA39, Original-28LOTS/Fairtrade-Logos. Front anhand Wickelprojektion geprüft. Original-Musterrückseite Geröstete Haselnuss 20 % aus Druckvorlage S. 37 (EAN 9120127281630), ausdrücklich kein bestätigter Haselnusssplitter-Datensatz. Rezeptur, Nährwerte, Allergene, EAN, Falze, Überlappung und Siegel vor Produktion prüfen. Schokolade schematisch in der Projektion, keine PDF/X-Validierung.
