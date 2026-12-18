@@ -1,0 +1,3 @@
+# MuseumsQuartier Wien – Gesalzenes Butterkaramell
+
+Entwurf v01, keine Druckfreigabe. 192 × 75 mm Endformat, 3 mm Beschnitt, Original-Schnittmarkenposition. Neues Motiv als Vektorgrafik in CMYK. Originales 28LOTS-Logo und Fairtrade-Kennzeichnung aus Wiener Motivserie, Butterkaramell-Rückseite aus Originaldruckdaten September 2024 (Seiten 38 und 18). Original-Farbprofil Coated FOGRA39 übernommen; finale PDF/X-4-Konformität nicht geprüft. Herstelleranschrift und Barcode sowie Rezeptur/Nährwerte und Fairtrade-Freigabe vor Druck kontrollieren. Vorderseitentext ist eingebettet; für vollständige Layoutbearbeitung in Illustrator/InDesign ggf. zusätzlich originale Quelldatei verwenden.
