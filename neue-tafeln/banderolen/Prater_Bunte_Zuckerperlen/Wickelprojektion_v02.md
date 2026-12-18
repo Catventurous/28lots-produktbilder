@@ -1,0 +1,3 @@
+# V02 – Wickelprojektion
+
+Tafel 75 × 150 mm, angenommene Dicke 9 mm, Banderole 192 × 75 mm + 3 mm Beschnitt. Vorderfläche 75 × 75 mm, Kunst und Text innerhalb der sichtbaren Vorderfläche. V01 ersetzt wegen seitlicher Motivverluste und Textanschnitt. V02 hält Titel, Artwork, Logo, Sortenbezeichnung und Fairtrade-Zeichen innerhalb der Trim- und Frontgrenzen. Rückseite bleibt Originaldaten Bunte Zuckerperlen 12 %. Schematische Silberfolie. Physische Dicke, Falzposition und Überlappungsrichtung vor Produktionsfreigabe verifizieren; linke Laschenbeschriftung kann bei angenommener Dicke hinter der Überlappung liegen. Kein validiertes PDF/X.
