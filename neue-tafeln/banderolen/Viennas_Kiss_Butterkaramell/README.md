@@ -1,0 +1,3 @@
+# Vienna’s Kiss – Gesalzenes Butterkaramell
+
+Banderole 192 × 75 mm + 3 mm Beschnitt. Tafel 75 × 150 mm, angenommene Dicke 9 mm. Originalillustration nach Gustav Klimts Der Kuss, flächige Gestaltung mit mittlerer Detaildichte, goldenen Ornamenten und Karamellstücken. Sujet 1536 × 1024 Pixel, CMYK FOGRA39, Original-28LOTS/Fairtrade-Logos. Front anhand Wickelprojektion geprüft, Ornamentüberlauf auf Seiten. Originalrückseite gesalzenes Butterkaramell (12 %), 85 g, EAN 9120127280169; Originaldruckdaten Seite 18. Vor Produktion EAN, Rezeptur, Falze, Überlappung und Siegel bestätigen. Schokolade schematisch in der Projektion; kein validiertes PDF/X.
