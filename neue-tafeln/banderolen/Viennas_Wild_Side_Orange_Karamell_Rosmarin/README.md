@@ -1,0 +1,3 @@
+# Vienna’s Wild Side
+
+28LOTS – Orange · Karamell · Rosmarin. Gestaltungsentwurf v01, Schiele inspiriert, passend zu Vienna’s Kiss. Originalrückseite aus dem Banderolenbogen, Seite 35. Originales 28LOTS-Logo und Fairtrade-Zeichen, EAN 9120127281616. Nettoformat 192 × 75 mm, 3 mm Beschnitt, Schnittmarken und Original-CMYK-Ausgabeprofil, Motiv eingebettet mit 485 ppi, Schriften eingebettet. Front 75 × 75 mm, Tafel 75 × 150 mm, angenommene Tafeldicke 9 mm, nur Randornamente werden umgeschlagen. Vor Serienproduktion bitte physische Falzlage, Barcode, aktualisierte Pflichtangaben und PDF/X-4-Anforderungen der Druckerei prüfen.
