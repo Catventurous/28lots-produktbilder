@@ -14,6 +14,7 @@ Die PDFs zeigen die verbindliche Gestaltung. Renderings veranschaulichen die gew
 |---|---|---|---|---|
 | Wiener Staatsoper A · Schrägansicht | Toffee · Karamellschokolade | [MUSTER](Wiener_Staatsoper_Toffee/A_Schraeg/28LOTS_Staatsoper_v02_MUSTER.pdf) | [Rendering](Wiener_Staatsoper_Toffee/A_Schraeg/28LOTS_Staatsoper_v02_Rendering.png) | [A4](Wiener_Staatsoper_Toffee/A_Schraeg/28LOTS_Staatsoper_v02_Wickelprobe.pdf) |
 | Wiener Staatsoper B · Frontalansicht | Toffee · Karamellschokolade | [MUSTER](Wiener_Staatsoper_Toffee/B_Frontal/28LOTS_Staatsoper_v03_MUSTER.pdf) | [Rendering](Wiener_Staatsoper_Toffee/B_Frontal/28LOTS_Staatsoper_v03_Rendering.png) | [A4](Wiener_Staatsoper_Toffee/B_Frontal/28LOTS_Staatsoper_v03_Wickelprobe.pdf) |
+| Wiener Palmenhaus | Mango Lassi | [MUSTER](Wiener_Palmenhaus_Mango_Lassi/28LOTS_Palmenhaus_v01_MUSTER.pdf) | [Rendering](Wiener_Palmenhaus_Mango_Lassi/28LOTS_Palmenhaus_v01_Rendering.png) | [A4](Wiener_Palmenhaus_Mango_Lassi/28LOTS_Palmenhaus_v01_Wickelprobe.pdf) |
 | Wiener Prater | Bunte Zuckerperlen | [V03](Prater_Bunte_Zuckerperlen/28LOTS_Prater_v03_Banderole.pdf) | [Rendering](Prater_Bunte_Zuckerperlen/28LOTS_Prater_v03_Rendering.png) | [A4](Prater_Bunte_Zuckerperlen/28LOTS_Prater_v03_Wickelprobe.pdf) |
 | Wiener MuseumsQuartier | Weiße Schokolade mit Himbeeren | [MUSTER](MuseumsQuartier_Weisse_Schokolade_Himbeere/28LOTS_MuseumsQuartier_v02_MUSTER.pdf) | [Rendering](MuseumsQuartier_Weisse_Schokolade_Himbeere/28LOTS_MuseumsQuartier_v02_Rendering.png) | [A4](MuseumsQuartier_Weisse_Schokolade_Himbeere/28LOTS_MuseumsQuartier_v02_Wickelprobe.pdf) |
 | Wiener Karlsplatz | Kandierte Minze | [MUSTER](Karlsplatz_Kandierte_Minze/28LOTS_Karlsplatz_v02_MUSTER.pdf) | [Rendering](Karlsplatz_Kandierte_Minze/28LOTS_Karlsplatz_v02_Rendering.png) | [A4](Karlsplatz_Kandierte_Minze/28LOTS_Karlsplatz_v02_Wickelprobe.pdf) |
@@ -33,6 +34,6 @@ Beide Varianten bleiben in der Auswahl. A zeigt die malerischen Originale, B die
 
 ## Gestaltung und Druck
 
-Lipizzaner und Naschkatze sind die Referenzen für Detailtiefe, Handschrift und Markenband. Beim Prater ist der Anteil der Zuckerperlen von 12 % vor der Freigabe mit der Produktion abzugleichen. Die Muster für Staatsoper, MuseumsQuartier, Rathaus und Karlsplatz enthalten ausdrücklich keine fremden Sortenangaben. Beim Karlsplatz zeigt die Visualisierung beispielhaft dunkle Schokolade.
+Lipizzaner und Naschkatze sind die Referenzen für Detailtiefe, Handschrift und Markenband. Beim Prater ist der Anteil der Zuckerperlen von 12 % vor der Freigabe mit der Produktion abzugleichen. Die Muster für Palmenhaus, Staatsoper, MuseumsQuartier, Rathaus und Karlsplatz enthalten ausdrücklich keine fremden Sortenangaben. Beim Karlsplatz zeigt die Visualisierung beispielhaft dunkle Schokolade.
 
 [Wickelstandard](28LOTS_Wickelstandard_75x150.md) · [Verworfene Versionen](../Archiv_VERWORFEN/)
