@@ -15,3 +15,7 @@ Die freigegebene Zeichnung zeigt den Marktgang, die gestreifte Markise und die k
 Die A4-Probe bei 100 % drucken und die 50-mm-Strecke nachmessen. Angenommene Tafelgröße 75 × 150 × 9 mm, Überlappung 24 mm. Die rechte Seite liegt außen.
 
 Die Rückseite stammt aus der Vorlage für Vollmilch Feige. Der bisherige EAN 9120127280206 wurde digital aus dem Druckbogen ausgelesen. Vor der Serie die endgültige GTIN festlegen, die Angaben prüfen und den Barcode am gedruckten Muster testen.
+
+## Fotomockup
+
+[Naschmarkt_Fotomockup.png](Naschmarkt_Fotomockup.png) zeigt die Gestaltung als generierte Produktansicht. Für den Andruck gilt die Druck-PDF.

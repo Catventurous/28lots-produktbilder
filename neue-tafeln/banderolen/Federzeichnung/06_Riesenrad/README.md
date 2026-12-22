@@ -26,3 +26,7 @@ Fotovorlage für die sichtbare Schokolade ist [Artikel 28059](../../../../webp/2
 Das freigegebene Motiv umfasst 789 × 682 Pixel bei 300 ppi. Der Andruck verwendet ein zusammenhängendes, verlustfrei komprimiertes CMYK-Bild mit 1.578 × 1.364 Pixeln. Die Interpolation auf 600 ppi erhält die Platzierung und erzeugt keine zusätzliche Zeichnung. Für neue Motive die flache Illustration in voller Auflösung vor dem Mockup sichern.
 
 Vor der Auflage 12 % Zuckerperlen, Kennzeichnung und Artikelzuordnung bestätigen. Die bisherige GTIN 9120127280244 wurde aus dem PDF ausgelesen. Endgültige GTIN einsetzen und am Druckmuster prüfen.
+
+## Fotomockup
+
+[Riesenrad_Fotomockup.png](Riesenrad_Fotomockup.png) zeigt die Gestaltung als generierte Produktansicht. Für den Andruck gilt die Druck-PDF.
