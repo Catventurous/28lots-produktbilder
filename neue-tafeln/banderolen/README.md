@@ -6,6 +6,8 @@ Stand 22. Dezember 2026 · [Vorderseiten in Originalgestaltung](Wien_AKTUELL.png
 
 [Staatsoper A und B im direkten Vergleich](Wiener_Staatsoper_Toffee/28LOTS_Staatsoper_AB.png)
 
+[Palmenhaus A und B im direkten Vergleich](Wiener_Palmenhaus_Mango_Lassi/28LOTS_Palmenhaus_AB.png)
+
 ## Aktuelle Gestaltung
 
 Die PDFs zeigen die verbindliche Gestaltung. Renderings veranschaulichen die gewickelte Tafel. Vor dem Seriendruck sind Rezeptur, Pflichtangaben, Siegel, EAN, Falze und Druckvorgaben zu bestätigen. Bei **MUSTER** fehlt die passende Rückseite. Diese Dateien sind für den Druck gesperrt.
@@ -14,7 +16,8 @@ Die PDFs zeigen die verbindliche Gestaltung. Renderings veranschaulichen die gew
 |---|---|---|---|---|
 | Wiener Staatsoper A · Schrägansicht | Toffee · Karamellschokolade | [MUSTER](Wiener_Staatsoper_Toffee/A_Schraeg/28LOTS_Staatsoper_v02_MUSTER.pdf) | [Rendering](Wiener_Staatsoper_Toffee/A_Schraeg/28LOTS_Staatsoper_v02_Rendering.png) | [A4](Wiener_Staatsoper_Toffee/A_Schraeg/28LOTS_Staatsoper_v02_Wickelprobe.pdf) |
 | Wiener Staatsoper B · Frontalansicht | Toffee · Karamellschokolade | [MUSTER](Wiener_Staatsoper_Toffee/B_Frontal/28LOTS_Staatsoper_v03_MUSTER.pdf) | [Rendering](Wiener_Staatsoper_Toffee/B_Frontal/28LOTS_Staatsoper_v03_Rendering.png) | [A4](Wiener_Staatsoper_Toffee/B_Frontal/28LOTS_Staatsoper_v03_Wickelprobe.pdf) |
-| Wiener Palmenhaus | Mango Lassi | [MUSTER](Wiener_Palmenhaus_Mango_Lassi/28LOTS_Palmenhaus_v02_MUSTER.pdf) | [Rendering](Wiener_Palmenhaus_Mango_Lassi/28LOTS_Palmenhaus_v02_Rendering.png) | [A4](Wiener_Palmenhaus_Mango_Lassi/28LOTS_Palmenhaus_v02_Wickelprobe.pdf) |
+| Wiener Palmenhaus A · Favorit | Mango Lassi | [MUSTER](Wiener_Palmenhaus_Mango_Lassi/A_Favorit/28LOTS_Palmenhaus_A_MUSTER.pdf) | [Rendering](Wiener_Palmenhaus_Mango_Lassi/A_Favorit/28LOTS_Palmenhaus_A_Rendering.png) | [A4](Wiener_Palmenhaus_Mango_Lassi/A_Favorit/28LOTS_Palmenhaus_A_Wickelprobe.pdf) |
+| Wiener Palmenhaus B · Detailreich | Mango Lassi | [MUSTER](Wiener_Palmenhaus_Mango_Lassi/B_Detailreich/28LOTS_Palmenhaus_B_MUSTER.pdf) | [Rendering](Wiener_Palmenhaus_Mango_Lassi/B_Detailreich/28LOTS_Palmenhaus_B_Rendering.png) | [A4](Wiener_Palmenhaus_Mango_Lassi/B_Detailreich/28LOTS_Palmenhaus_B_Wickelprobe.pdf) |
 | Wiener Prater | Bunte Zuckerperlen | [V04](Prater_Bunte_Zuckerperlen/28LOTS_Prater_v04_Banderole.pdf) | [Rendering](Prater_Bunte_Zuckerperlen/28LOTS_Prater_v04_Rendering.png) | [A4](Prater_Bunte_Zuckerperlen/28LOTS_Prater_v04_Wickelprobe.pdf) |
 | Wiener MuseumsQuartier | Weiße Schokolade mit Himbeeren | [MUSTER](MuseumsQuartier_Weisse_Schokolade_Himbeere/28LOTS_MuseumsQuartier_v02_MUSTER.pdf) | [Rendering](MuseumsQuartier_Weisse_Schokolade_Himbeere/28LOTS_MuseumsQuartier_v02_Rendering.png) | [A4](MuseumsQuartier_Weisse_Schokolade_Himbeere/28LOTS_MuseumsQuartier_v02_Wickelprobe.pdf) |
 | Wiener Karlsplatz | Kandierte Minze | [MUSTER](Karlsplatz_Kandierte_Minze/28LOTS_Karlsplatz_v02_MUSTER.pdf) | [Rendering](Karlsplatz_Kandierte_Minze/28LOTS_Karlsplatz_v02_Rendering.png) | [A4](Karlsplatz_Kandierte_Minze/28LOTS_Karlsplatz_v02_Wickelprobe.pdf) |
