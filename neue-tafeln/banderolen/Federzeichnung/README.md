@@ -2,7 +2,9 @@
 
 [Motivvergleich in Originalgröße · Lipizzaner, Naschmarkt und Secession](28LOTS_Motivvergleich.pdf)
 
-Die Druckbögen und A4-Proben dieser drei Motive enthalten die Illustrationen mit 436 ppi in CMYK und verlustfreier Kompression. Das Vergleichsblatt zeigt die frühere und die neue Gestaltung nebeneinander.
+[Lipizzaner · Blütenzauber mit Originalzeichen und Mockup](02_Lipizzaner/README.md)
+
+Lipizzaner und Riesenrad sind von 300 auf 600 ppi interpoliert. Naschmarkt und Secession liegen mit 436 ppi vor. Der Naschmarkt wird überarbeitet. Alle vier Illustrationen sind verlustfrei in CMYK eingebettet.
 
 [Technisches Datenblatt](28LOTS_Datenblatt.pdf) · [Vektorraster mit sechs Ebenen](28LOTS_Vektorraster.pdf)
 
