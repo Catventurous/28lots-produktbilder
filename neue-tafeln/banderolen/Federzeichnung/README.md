@@ -1,5 +1,9 @@
 # 28LOTS · Wiener Federzeichnungen
 
+[Motivvergleich in Originalgröße · Lipizzaner, Naschmarkt und Secession](28LOTS_Motivvergleich.pdf)
+
+Die Druckbögen und A4-Proben dieser drei Motive enthalten die Illustrationen mit 436 ppi in CMYK und verlustfreier Kompression. Das Vergleichsblatt zeigt die frühere und die neue Gestaltung nebeneinander.
+
 [Technisches Datenblatt](28LOTS_Datenblatt.pdf) · [Vektorraster mit sechs Ebenen](28LOTS_Vektorraster.pdf)
 
 Stand 22. Dezember 2026. Zehn Fassungen für den Andruck. Die bisherigen EAN-13 in neun PDFs wurden digital ausgelesen und mit den Vorlagen verglichen. Vor dem Seriendruck die endgültige GTIN je Artikel einsetzen und das Druckmuster prüfen. Bei der Karlskirche bleiben die sortenspezifischen Felder frei. Für das Riesenrad die 12 % Zuckerperlen mit der Produktion abgleichen.
