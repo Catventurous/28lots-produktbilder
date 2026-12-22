@@ -4,6 +4,8 @@
 
 Stand 22. Dezember 2026. Zehn Fassungen für den Andruck. Die bisherigen EAN-13 in neun PDFs wurden digital ausgelesen und mit den Vorlagen verglichen. Vor dem Seriendruck die endgültige GTIN je Artikel einsetzen und das Druckmuster prüfen. Bei der Karlskirche bleiben die sortenspezifischen Felder frei. Für das Riesenrad die 12 % Zuckerperlen mit der Produktion abgleichen.
 
+[Riesenrad · Gestaltungsreferenz und Einzelansicht](06_Riesenrad/README.md)
+
 ![Riesenrad](06_Riesenrad/Riesenrad_Rendering.jpg)
 
 | Motiv | Sorte | Bogen | Tafel | Probe |
