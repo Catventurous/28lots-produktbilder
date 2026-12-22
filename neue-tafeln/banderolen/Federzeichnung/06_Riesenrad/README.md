@@ -19,6 +19,10 @@
 
 Fotovorlage für die sichtbare Schokolade ist [Artikel 28059](../../../../webp/28059.webp). Das 3D-Modell verwendet die abgewickelte PDF-Seite. Die Zeichnung und Handschrift stammen aus der ausgewählten Ansicht, für den Druck vom fotografierten Hintergrund getrennt. Das Original-Logo und das Kakaosiegel sind Vektoren.
 
-192 × 75 mm Endformat, 3 mm Beschnitt, Motivachse 78,32 mm, CMYK mit FOGRA39, 300 ppi. Die Falze sind für eine 75 × 150 × 9 mm große Tafel gerechnet. A4-Probe bei 100 % drucken und am verpackten Original anlegen.
+192 × 75 mm Endformat, 3 mm Beschnitt, Motivachse 78,32 mm, CMYK mit FOGRA39, 600 ppi Ausgabeauflösung. Die Falze sind für eine 75 × 150 × 9 mm große Tafel gerechnet. A4-Probe bei 100 % drucken und am verpackten Original anlegen.
+
+[Druckvergleich mit Originalgröße und sechsfacher Vergrößerung](Riesenrad_Druckvergleich.pdf)
+
+Das freigegebene Motiv umfasst 789 × 682 Pixel bei 300 ppi. Der Andruck verwendet ein zusammenhängendes, verlustfrei komprimiertes CMYK-Bild mit 1.578 × 1.364 Pixeln. Die Interpolation auf 600 ppi erhält die Platzierung und erzeugt keine zusätzliche Zeichnung. Für neue Motive die flache Illustration in voller Auflösung vor dem Mockup sichern.
 
 Vor der Auflage 12 % Zuckerperlen, Kennzeichnung und Artikelzuordnung bestätigen. Die bisherige GTIN 9120127280244 wurde aus dem PDF ausgelesen. Endgültige GTIN einsetzen und am Druckmuster prüfen.
