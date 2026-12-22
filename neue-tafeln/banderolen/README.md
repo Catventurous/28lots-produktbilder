@@ -10,6 +10,8 @@ Stand 22. Dezember 2026 · [Vorderseiten in Originalgestaltung](Wien_AKTUELL.png
 
 [ROCK ME · Smoking und Duo jeweils mit und ohne Sortenstreifen](Rock_Me_Chili/)
 
+[Federzeichnungen · 10 Fassungen mit Andruck, 3D-Ansichten und Wickelproben](Federzeichnung/README.md)
+
 ## Aktuelle Gestaltung
 
 Die PDFs zeigen die verbindliche Gestaltung. Renderings veranschaulichen die gewickelte Tafel. Vor dem Seriendruck sind Rezeptur, Pflichtangaben, Siegel, EAN, Falze und Druckvorgaben zu bestätigen. Bei **MUSTER** fehlt die passende Rückseite. Diese Dateien sind für den Druck gesperrt.
