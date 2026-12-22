@@ -6,7 +6,9 @@
 
 [Wiener Naschmarkt · Vollmilch Feige und Mockup](03_Naschmarkt/README.md)
 
-Lipizzaner, Naschmarkt und Riesenrad sind von 300 auf 600 ppi interpoliert. Die Secession liegt mit 436 ppi vor. Alle vier Illustrationen sind verlustfrei in CMYK eingebettet.
+[Wiener Secession · Pistazie und Mockup](04_Secession/README.md)
+
+Lipizzaner, Naschmarkt, Secession und Riesenrad sind von 300 auf 600 ppi interpoliert. Alle vier Illustrationen sind verlustfrei in CMYK eingebettet.
 
 [Technisches Datenblatt](28LOTS_Datenblatt.pdf) · [Vektorraster mit sechs Ebenen](28LOTS_Vektorraster.pdf)
 
