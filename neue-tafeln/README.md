@@ -1,14 +1,11 @@
-# 28LOTS · Neue Tafeln und Banderolen
+# 28LOTS · Neue Tafeln
 
-Archiv neuer Designideen, nicht freigegebener Entwürfe und Mockups.
+[Alle aktuellen Banderolen, Renderings und Wickelproben](banderolen/README.md)
 
-- `mockups/`: Produktvisualisierungen, nach Motiv und Version benannt.
-- `banderolen/`: flache Banderolenentwürfe und überprüfte Druckdaten, getrennt von Mockups.
-- Originale nicht überschreiben; neue Varianten mit Versionsnummer ergänzen.
-- Druckdaten erst nach Prüfung von Maßen, Beschnitt, Farbraum, Schriften, Pflichttexten und Freigabe als druckfertig kennzeichnen.
-- Das Repository ist öffentlich. Keine nicht zur Veröffentlichung bestimmten Inhalte oder Original-Druckvorlagen Dritter hier ablegen.
+![Wiener Edition](banderolen/Wien_AKTUELL.png)
 
-## MuseumsQuartier Wien
+**Schiele ist noch offen.** [Original und Neufassung vergleichen](banderolen/Schiele_AB.png)
 
-- [Variante 01](mockups/MuseumsQuartier_Wien_v01.png)
-- [Variante 02](mockups/MuseumsQuartier_Wien_v02.png)
+[Historische Entwürfe · VERWORFEN](Archiv_VERWORFEN/) bleiben ausschließlich zur Dokumentation erhalten.
+
+Originale bei Änderungen erhalten und neue Varianten mit Versionsnummer ergänzen. Keine vertraulichen Inhalte oder Original-Druckvorlagen Dritter veröffentlichen.
